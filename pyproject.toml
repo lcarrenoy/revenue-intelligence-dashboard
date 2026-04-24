@@ -1,0 +1,18 @@
+[project]
+name = "revenue-intelligence-dashboard"
+version = "0.1.0"
+description = "Revenue analytics platform: cohorts, churn, CAC/LTV, variance analysis. Advanced SQL (CTEs"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
